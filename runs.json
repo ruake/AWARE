@@ -1,12 +1,12 @@
 [
   {
-    "id": "suite_nightly_prod-20261209T020155",
+    "id": "suite_nightly_prod-20261209T020233",
     "suite": "suite_nightly_prod",
     "env": "PROD",
-    "envLabel": "PROD / Staging",
+    "envLabel": "PROD / Production",
     "tier": "PROD",
-    "network": "staging",
-    "started": "2026-12-09T02:01:55Z",
+    "network": "production",
+    "started": "2026-12-09T02:02:33Z",
     "duration": 0,
     "passed": 0,
     "failed": 0,
@@ -14,7 +14,7 @@
     "passPct": 0,
     "failures": 0,
     "runnerType": "playwright",
-    "ghRunId": "48209517011"
+    "ghRunId": "48209528407"
   },
   {
     "id": "run_20260708_mrbfk2ep",
