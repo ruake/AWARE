@@ -1,5 +1,22 @@
 [
   {
+    "id": "suite_continuous-20261209T020041",
+    "suite": "suite_continuous",
+    "env": "QA",
+    "envLabel": "QA / Staging",
+    "tier": "QA",
+    "network": "staging",
+    "started": "2026-12-09T02:00:41Z",
+    "duration": 7271,
+    "passed": 1,
+    "failed": 1,
+    "total": 2,
+    "passPct": 50,
+    "failures": 1,
+    "runnerType": "pytest",
+    "ghRunId": "48209459853"
+  },
+  {
     "id": "run_20260708_mrbfk2ep",
     "label": "suite_smoke — PROD / Production",
     "suiteId": "suite_smoke",
