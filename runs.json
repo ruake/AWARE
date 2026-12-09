@@ -1,20 +1,20 @@
 [
   {
-    "id": "suite_regression_qa-20261209T020115",
-    "suite": "suite_regression_qa",
-    "env": "QA",
-    "envLabel": "QA / Production",
-    "tier": "QA",
-    "network": "production",
-    "started": "2026-12-09T02:01:15Z",
-    "duration": 5450,
+    "id": "suite_nightly_prod-20261209T020127",
+    "suite": "suite_nightly_prod",
+    "env": "PROD",
+    "envLabel": "PROD / Staging",
+    "tier": "PROD",
+    "network": "staging",
+    "started": "2026-12-09T02:01:27Z",
+    "duration": 3976,
     "passed": 0,
     "failed": 0,
     "total": 0,
     "passPct": 0,
     "failures": 0,
     "runnerType": "pytest",
-    "ghRunId": "48209505385"
+    "ghRunId": "48209539829"
   },
   {
     "id": "run_20260708_mrbfk2ep",
