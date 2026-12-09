@@ -1,20 +1,543 @@
 [
   {
-    "id": "suite_continuous-20261209T020041",
-    "suite": "suite_continuous",
-    "env": "QA",
-    "envLabel": "QA / Staging",
-    "tier": "QA",
+    "id": "nightly__pyte_mxfhefrw_g1h9",
+    "label": "Nightly Regression — PROD (Staging + Production) — PROD / Production (pytest)",
+    "suiteId": "suite_nightly_prod",
+    "envId": "prod_prod",
+    "status": "RUNNING",
+    "conditions": [
+      {
+        "type": "Dispatched",
+        "status": "True",
+        "reason": "WorkflowDispatched",
+        "message": "Dispatched via scheduler",
+        "lastTransitionTime": "2026-12-09T02:00:48.975Z"
+      },
+      {
+        "type": "WorkflowRunning",
+        "status": "True",
+        "reason": "InProgress",
+        "message": "Workflow is executing",
+        "lastTransitionTime": "2026-12-09T02:00:48.976Z"
+      },
+      {
+        "type": "Completed",
+        "status": "False",
+        "reason": "InProgress",
+        "message": "Awaiting completion",
+        "lastTransitionTime": "2026-12-09T02:00:48.976Z"
+      },
+      {
+        "type": "Passed",
+        "status": "Unknown",
+        "reason": "Pending",
+        "message": "Not yet determined",
+        "lastTransitionTime": "2026-12-09T02:00:48.976Z"
+      },
+      {
+        "type": "Reconciled",
+        "status": "True",
+        "reason": "Reconciled",
+        "message": "Initial state set",
+        "lastTransitionTime": "2026-12-09T02:00:48.976Z"
+      }
+    ],
+    "passPct": 0,
+    "failures": 0,
+    "duration": "—",
+    "durationMs": 0,
+    "started": "2026-12-09T02:00:03.185Z",
+    "build": "6184979",
+    "rev": "6184979e01f673905139589c194eab38198db2f7",
+    "env": "PROD",
+    "network": "production",
+    "workflowRunId": null
+  },
+  {
+    "id": "nightly__pyte_mxfhec8r_onnh",
+    "label": "Nightly Regression — PROD (Staging + Production) — PROD / Staging (pytest)",
+    "suiteId": "suite_nightly_prod",
+    "envId": "prod_staging",
+    "status": "RUNNING",
+    "conditions": [
+      {
+        "type": "Dispatched",
+        "status": "True",
+        "reason": "WorkflowDispatched",
+        "message": "Dispatched via scheduler",
+        "lastTransitionTime": "2026-12-09T02:00:44.400Z"
+      },
+      {
+        "type": "WorkflowRunning",
+        "status": "True",
+        "reason": "InProgress",
+        "message": "Workflow is executing",
+        "lastTransitionTime": "2026-12-09T02:00:44.400Z"
+      },
+      {
+        "type": "Completed",
+        "status": "False",
+        "reason": "InProgress",
+        "message": "Awaiting completion",
+        "lastTransitionTime": "2026-12-09T02:00:44.400Z"
+      },
+      {
+        "type": "Passed",
+        "status": "Unknown",
+        "reason": "Pending",
+        "message": "Not yet determined",
+        "lastTransitionTime": "2026-12-09T02:00:44.400Z"
+      },
+      {
+        "type": "Reconciled",
+        "status": "True",
+        "reason": "Reconciled",
+        "message": "Initial state set",
+        "lastTransitionTime": "2026-12-09T02:00:44.400Z"
+      }
+    ],
+    "passPct": 0,
+    "failures": 0,
+    "duration": "—",
+    "durationMs": 0,
+    "started": "2026-12-09T02:00:03.185Z",
+    "build": "6184979",
+    "rev": "6184979e01f673905139589c194eab38198db2f7",
+    "env": "PROD",
     "network": "staging",
-    "started": "2026-12-09T02:00:41Z",
-    "duration": 7271,
-    "passed": 1,
-    "failed": 1,
-    "total": 2,
-    "passPct": 50,
-    "failures": 1,
-    "runnerType": "pytest",
-    "ghRunId": "48209459853"
+    "workflowRunId": null
+  },
+  {
+    "id": "nightly__play_mxfhe8qy_eqfc",
+    "label": "Nightly Regression — PROD (Staging + Production) — PROD / Production (playwright)",
+    "suiteId": "suite_nightly_prod",
+    "envId": "prod_prod",
+    "status": "RUNNING",
+    "conditions": [
+      {
+        "type": "Dispatched",
+        "status": "True",
+        "reason": "WorkflowDispatched",
+        "message": "Dispatched via scheduler",
+        "lastTransitionTime": "2026-12-09T02:00:39.869Z"
+      },
+      {
+        "type": "WorkflowRunning",
+        "status": "True",
+        "reason": "InProgress",
+        "message": "Workflow is executing",
+        "lastTransitionTime": "2026-12-09T02:00:39.869Z"
+      },
+      {
+        "type": "Completed",
+        "status": "False",
+        "reason": "InProgress",
+        "message": "Awaiting completion",
+        "lastTransitionTime": "2026-12-09T02:00:39.869Z"
+      },
+      {
+        "type": "Passed",
+        "status": "Unknown",
+        "reason": "Pending",
+        "message": "Not yet determined",
+        "lastTransitionTime": "2026-12-09T02:00:39.869Z"
+      },
+      {
+        "type": "Reconciled",
+        "status": "True",
+        "reason": "Reconciled",
+        "message": "Initial state set",
+        "lastTransitionTime": "2026-12-09T02:00:39.869Z"
+      }
+    ],
+    "passPct": 0,
+    "failures": 0,
+    "duration": "—",
+    "durationMs": 0,
+    "started": "2026-12-09T02:00:03.185Z",
+    "build": "6184979",
+    "rev": "6184979e01f673905139589c194eab38198db2f7",
+    "env": "PROD",
+    "network": "production",
+    "workflowRunId": null
+  },
+  {
+    "id": "nightly__play_mxfhe58s_v8mo",
+    "label": "Nightly Regression — PROD (Staging + Production) — PROD / Staging (playwright)",
+    "suiteId": "suite_nightly_prod",
+    "envId": "prod_staging",
+    "status": "RUNNING",
+    "conditions": [
+      {
+        "type": "Dispatched",
+        "status": "True",
+        "reason": "WorkflowDispatched",
+        "message": "Dispatched via scheduler",
+        "lastTransitionTime": "2026-12-09T02:00:35.328Z"
+      },
+      {
+        "type": "WorkflowRunning",
+        "status": "True",
+        "reason": "InProgress",
+        "message": "Workflow is executing",
+        "lastTransitionTime": "2026-12-09T02:00:35.328Z"
+      },
+      {
+        "type": "Completed",
+        "status": "False",
+        "reason": "InProgress",
+        "message": "Awaiting completion",
+        "lastTransitionTime": "2026-12-09T02:00:35.328Z"
+      },
+      {
+        "type": "Passed",
+        "status": "Unknown",
+        "reason": "Pending",
+        "message": "Not yet determined",
+        "lastTransitionTime": "2026-12-09T02:00:35.328Z"
+      },
+      {
+        "type": "Reconciled",
+        "status": "True",
+        "reason": "Reconciled",
+        "message": "Initial state set",
+        "lastTransitionTime": "2026-12-09T02:00:35.328Z"
+      }
+    ],
+    "passPct": 0,
+    "failures": 0,
+    "duration": "—",
+    "durationMs": 0,
+    "started": "2026-12-09T02:00:03.185Z",
+    "build": "6184979",
+    "rev": "6184979e01f673905139589c194eab38198db2f7",
+    "env": "PROD",
+    "network": "staging",
+    "workflowRunId": null
+  },
+  {
+    "id": "regressi_pyte_mxfhe1p4_5cgq",
+    "label": "Full Regression — QA (Staging + Production) — QA / Production (pytest)",
+    "suiteId": "suite_regression_qa",
+    "envId": "qa_prod",
+    "status": "RUNNING",
+    "conditions": [
+      {
+        "type": "Dispatched",
+        "status": "True",
+        "reason": "WorkflowDispatched",
+        "message": "Dispatched via scheduler",
+        "lastTransitionTime": "2026-12-09T02:00:30.736Z"
+      },
+      {
+        "type": "WorkflowRunning",
+        "status": "True",
+        "reason": "InProgress",
+        "message": "Workflow is executing",
+        "lastTransitionTime": "2026-12-09T02:00:30.736Z"
+      },
+      {
+        "type": "Completed",
+        "status": "False",
+        "reason": "InProgress",
+        "message": "Awaiting completion",
+        "lastTransitionTime": "2026-12-09T02:00:30.736Z"
+      },
+      {
+        "type": "Passed",
+        "status": "Unknown",
+        "reason": "Pending",
+        "message": "Not yet determined",
+        "lastTransitionTime": "2026-12-09T02:00:30.736Z"
+      },
+      {
+        "type": "Reconciled",
+        "status": "True",
+        "reason": "Reconciled",
+        "message": "Initial state set",
+        "lastTransitionTime": "2026-12-09T02:00:30.736Z"
+      }
+    ],
+    "passPct": 0,
+    "failures": 0,
+    "duration": "—",
+    "durationMs": 0,
+    "started": "2026-12-09T02:00:03.185Z",
+    "build": "6184979",
+    "rev": "6184979e01f673905139589c194eab38198db2f7",
+    "env": "QA",
+    "network": "production",
+    "workflowRunId": null
+  },
+  {
+    "id": "regressi_pyte_mxfhdy6m_0u31",
+    "label": "Full Regression — QA (Staging + Production) — QA / Staging (pytest)",
+    "suiteId": "suite_regression_qa",
+    "envId": "qa_staging",
+    "status": "RUNNING",
+    "conditions": [
+      {
+        "type": "Dispatched",
+        "status": "True",
+        "reason": "WorkflowDispatched",
+        "message": "Dispatched via scheduler",
+        "lastTransitionTime": "2026-12-09T02:00:26.178Z"
+      },
+      {
+        "type": "WorkflowRunning",
+        "status": "True",
+        "reason": "InProgress",
+        "message": "Workflow is executing",
+        "lastTransitionTime": "2026-12-09T02:00:26.178Z"
+      },
+      {
+        "type": "Completed",
+        "status": "False",
+        "reason": "InProgress",
+        "message": "Awaiting completion",
+        "lastTransitionTime": "2026-12-09T02:00:26.178Z"
+      },
+      {
+        "type": "Passed",
+        "status": "Unknown",
+        "reason": "Pending",
+        "message": "Not yet determined",
+        "lastTransitionTime": "2026-12-09T02:00:26.178Z"
+      },
+      {
+        "type": "Reconciled",
+        "status": "True",
+        "reason": "Reconciled",
+        "message": "Initial state set",
+        "lastTransitionTime": "2026-12-09T02:00:26.178Z"
+      }
+    ],
+    "passPct": 0,
+    "failures": 0,
+    "duration": "—",
+    "durationMs": 0,
+    "started": "2026-12-09T02:00:03.185Z",
+    "build": "6184979",
+    "rev": "6184979e01f673905139589c194eab38198db2f7",
+    "env": "QA",
+    "network": "staging",
+    "workflowRunId": null
+  },
+  {
+    "id": "regressi_play_mxfhdum6_3ncq",
+    "label": "Full Regression — QA (Staging + Production) — QA / Production (playwright)",
+    "suiteId": "suite_regression_qa",
+    "envId": "qa_prod",
+    "status": "RUNNING",
+    "conditions": [
+      {
+        "type": "Dispatched",
+        "status": "True",
+        "reason": "WorkflowDispatched",
+        "message": "Dispatched via scheduler",
+        "lastTransitionTime": "2026-12-09T02:00:21.555Z"
+      },
+      {
+        "type": "WorkflowRunning",
+        "status": "True",
+        "reason": "InProgress",
+        "message": "Workflow is executing",
+        "lastTransitionTime": "2026-12-09T02:00:21.555Z"
+      },
+      {
+        "type": "Completed",
+        "status": "False",
+        "reason": "InProgress",
+        "message": "Awaiting completion",
+        "lastTransitionTime": "2026-12-09T02:00:21.555Z"
+      },
+      {
+        "type": "Passed",
+        "status": "Unknown",
+        "reason": "Pending",
+        "message": "Not yet determined",
+        "lastTransitionTime": "2026-12-09T02:00:21.555Z"
+      },
+      {
+        "type": "Reconciled",
+        "status": "True",
+        "reason": "Reconciled",
+        "message": "Initial state set",
+        "lastTransitionTime": "2026-12-09T02:00:21.555Z"
+      }
+    ],
+    "passPct": 0,
+    "failures": 0,
+    "duration": "—",
+    "durationMs": 0,
+    "started": "2026-12-09T02:00:03.185Z",
+    "build": "6184979",
+    "rev": "6184979e01f673905139589c194eab38198db2f7",
+    "env": "QA",
+    "network": "production",
+    "workflowRunId": null
+  },
+  {
+    "id": "regressi_play_mxfhdr4j_6zu9",
+    "label": "Full Regression — QA (Staging + Production) — QA / Staging (playwright)",
+    "suiteId": "suite_regression_qa",
+    "envId": "qa_staging",
+    "status": "RUNNING",
+    "conditions": [
+      {
+        "type": "Dispatched",
+        "status": "True",
+        "reason": "WorkflowDispatched",
+        "message": "Dispatched via scheduler",
+        "lastTransitionTime": "2026-12-09T02:00:17.030Z"
+      },
+      {
+        "type": "WorkflowRunning",
+        "status": "True",
+        "reason": "InProgress",
+        "message": "Workflow is executing",
+        "lastTransitionTime": "2026-12-09T02:00:17.030Z"
+      },
+      {
+        "type": "Completed",
+        "status": "False",
+        "reason": "InProgress",
+        "message": "Awaiting completion",
+        "lastTransitionTime": "2026-12-09T02:00:17.030Z"
+      },
+      {
+        "type": "Passed",
+        "status": "Unknown",
+        "reason": "Pending",
+        "message": "Not yet determined",
+        "lastTransitionTime": "2026-12-09T02:00:17.030Z"
+      },
+      {
+        "type": "Reconciled",
+        "status": "True",
+        "reason": "Reconciled",
+        "message": "Initial state set",
+        "lastTransitionTime": "2026-12-09T02:00:17.030Z"
+      }
+    ],
+    "passPct": 0,
+    "failures": 0,
+    "duration": "—",
+    "durationMs": 0,
+    "started": "2026-12-09T02:00:03.185Z",
+    "build": "6184979",
+    "rev": "6184979e01f673905139589c194eab38198db2f7",
+    "env": "QA",
+    "network": "staging",
+    "workflowRunId": null
+  },
+  {
+    "id": "continuo_pyte_mxfhdnhj_maah",
+    "label": "Continuous — QA / Staging (Every 30min) — QA / Staging (pytest)",
+    "suiteId": "suite_continuous",
+    "envId": "qa_staging",
+    "status": "RUNNING",
+    "conditions": [
+      {
+        "type": "Dispatched",
+        "status": "True",
+        "reason": "WorkflowDispatched",
+        "message": "Dispatched via scheduler",
+        "lastTransitionTime": "2026-12-09T02:00:12.315Z"
+      },
+      {
+        "type": "WorkflowRunning",
+        "status": "True",
+        "reason": "InProgress",
+        "message": "Workflow is executing",
+        "lastTransitionTime": "2026-12-09T02:00:12.315Z"
+      },
+      {
+        "type": "Completed",
+        "status": "False",
+        "reason": "InProgress",
+        "message": "Awaiting completion",
+        "lastTransitionTime": "2026-12-09T02:00:12.315Z"
+      },
+      {
+        "type": "Passed",
+        "status": "Unknown",
+        "reason": "Pending",
+        "message": "Not yet determined",
+        "lastTransitionTime": "2026-12-09T02:00:12.315Z"
+      },
+      {
+        "type": "Reconciled",
+        "status": "True",
+        "reason": "Reconciled",
+        "message": "Initial state set",
+        "lastTransitionTime": "2026-12-09T02:00:12.315Z"
+      }
+    ],
+    "passPct": 0,
+    "failures": 0,
+    "duration": "—",
+    "durationMs": 0,
+    "started": "2026-12-09T02:00:03.185Z",
+    "build": "6184979",
+    "rev": "6184979e01f673905139589c194eab38198db2f7",
+    "env": "QA",
+    "network": "staging",
+    "workflowRunId": null
+  },
+  {
+    "id": "continuo_play_mxfhdjz3_y8jg",
+    "label": "Continuous — QA / Staging (Every 30min) — QA / Staging (playwright)",
+    "suiteId": "suite_continuous",
+    "envId": "qa_staging",
+    "status": "RUNNING",
+    "conditions": [
+      {
+        "type": "Dispatched",
+        "status": "True",
+        "reason": "WorkflowDispatched",
+        "message": "Dispatched via scheduler",
+        "lastTransitionTime": "2026-12-09T02:00:07.764Z"
+      },
+      {
+        "type": "WorkflowRunning",
+        "status": "True",
+        "reason": "InProgress",
+        "message": "Workflow is executing",
+        "lastTransitionTime": "2026-12-09T02:00:07.764Z"
+      },
+      {
+        "type": "Completed",
+        "status": "False",
+        "reason": "InProgress",
+        "message": "Awaiting completion",
+        "lastTransitionTime": "2026-12-09T02:00:07.764Z"
+      },
+      {
+        "type": "Passed",
+        "status": "Unknown",
+        "reason": "Pending",
+        "message": "Not yet determined",
+        "lastTransitionTime": "2026-12-09T02:00:07.764Z"
+      },
+      {
+        "type": "Reconciled",
+        "status": "True",
+        "reason": "Reconciled",
+        "message": "Initial state set",
+        "lastTransitionTime": "2026-12-09T02:00:07.764Z"
+      }
+    ],
+    "passPct": 0,
+    "failures": 0,
+    "duration": "—",
+    "durationMs": 0,
+    "started": "2026-12-09T02:00:03.185Z",
+    "build": "6184979",
+    "rev": "6184979e01f673905139589c194eab38198db2f7",
+    "env": "QA",
+    "network": "staging",
+    "workflowRunId": null
   },
   {
     "id": "run_20260708_mrbfk2ep",
