@@ -1,20 +1,20 @@
 [
   {
-    "id": "suite_regression_qa-20261214T000106",
+    "id": "suite_regression_qa-20261214T000127",
     "suite": "suite_regression_qa",
     "env": "QA",
     "envLabel": "QA / Staging",
     "tier": "QA",
     "network": "staging",
-    "started": "2026-12-14T00:01:06Z",
-    "duration": 5099,
+    "started": "2026-12-14T00:01:27Z",
+    "duration": 0,
     "passed": 0,
     "failed": 0,
     "total": 0,
     "passPct": 0,
     "failures": 0,
-    "runnerType": "pytest",
-    "ghRunId": "49182130416"
+    "runnerType": "playwright",
+    "ghRunId": "49182112865"
   },
   {
     "id": "run_20260708_mrbfk2ep",
