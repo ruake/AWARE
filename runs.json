@@ -1,12 +1,12 @@
 [
   {
-    "id": "suite_continuous-20261231T160158",
-    "suite": "suite_continuous",
+    "id": "suite_regression_qa-20261231T160212",
+    "suite": "suite_regression_qa",
     "env": "QA",
-    "envLabel": "QA / Staging",
+    "envLabel": "QA / Production",
     "tier": "QA",
-    "network": "staging",
-    "started": "2026-12-31T16:01:58Z",
+    "network": "production",
+    "started": "2026-12-31T16:02:12Z",
     "duration": 0,
     "passed": 0,
     "failed": 0,
@@ -14,7 +14,7 @@
     "passPct": 0,
     "failures": 0,
     "runnerType": "playwright",
-    "ghRunId": "52995424843"
+    "ghRunId": "52995461326"
   },
   {
     "id": "run_20260708_mrbfk2ep",
